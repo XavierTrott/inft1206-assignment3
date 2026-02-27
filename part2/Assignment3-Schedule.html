@@ -1,21 +1,22 @@
 <!--
 Name: Xavier Trott
-File: Assignment2_Schedule.html
-Date: 8 February 2026
-Description: Making a basic webpage to display my college schedule
+File: Assignment3_Schedule.html
+Date: 26 February 2026
+Description: Improving my basic webpage of my college schedule using css
 -->
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <title>Weekday Schedule</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
     <h1>Weekly Schedule</h1>
 
-    <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse;">
+    <table>
     <caption><strong>Weekly Schedule (Monday to Friday, 8:00 AM – 9:00 PM)</strong></caption>
 
     <thead>
@@ -44,8 +45,8 @@ Description: Making a basic webpage to display my college schedule
             <td></td> <td></td> <td></td> <td></td>
             <td></td><td></td> <td></td> <td></td>
             <td></td>
-            <td colspan="2" style="text-align:center">Object-Oriented Programming</td>
-            <td colspan="2" style="text-align:center">Enterprise Client Support</td>
+            <td colspan="2">Object-Oriented Programming</td>
+            <td colspan="2">Enterprise Client Support</td>
         </tr>
 
         <!-- Tuesday -->
@@ -53,13 +54,12 @@ Description: Making a basic webpage to display my college schedule
             <th>Tuesday</th>
             <td></td><td></td><td></td> <td></td>
             <td></td> <td></td>
-            <td colspan="2" style="text-align:center;">Data Comm and Networking</td>
+            <td colspan="2">Data Comm and Networking</td>
             <td></td>
-            <!-- rowspan example added here -->
-            <td rowspan="2" colspan="2" style="text-align:center;">
+            <td rowspan="2" colspan="2">
                 Object-Oriented Programming
             </td>
-            <td colspan="2" style="text-align:center;">Web Development</td>
+            <td colspan="2">Web Development</td>
         </tr>
 
         <!-- Wednesday -->
@@ -67,29 +67,28 @@ Description: Making a basic webpage to display my college schedule
             <th>Wednesday</th>
             <td></td> <td></td> <td></td> <td></td>
             <td></td><td></td>
-            <td colspan="2" style="text-align:center">Computer Systems Software</td>
+            <td colspan="2">Computer Systems Software</td>
             <td></td>
-            <!-- OOP cell removed here because rowspan covers it -->
-            <td colspan="2" style="text-align:center">Web Development</td>
+            <td colspan="2">Web Development</td>
         </tr>
 
         <!-- Thursday -->
         <tr>
             <th>Thursday</th>
             <td></td> <td></td><td></td><td></td>
-            <td colspan="2" style="text-align:center">Computer Systems Software</td>
+            <td colspan="2">Computer Systems Software</td>
             <td></td> <td></td> <td></td>
-            <td colspan="2" style="text-align:center">Enterprise Client Support</td>
-            <td colspan="2" style="text-align:center">Computer Architecture</td>
+            <td colspan="2">Enterprise Client Support</td>
+            <td colspan="2">Computer Architecture</td>
         </tr>
 
         <!-- Friday -->
         <tr>
             <th>Friday</th>
             <td></td> <td></td> <td></td> <td></td>
-            <td colspan="2" style="text-align:center;">Data Comm and Networking</td>
+            <td colspan="2">Data Comm and Networking</td>
             <td></td> <td></td> <td></td>
-            <td colspan="2" style="text-align:center">Computer Architecture</td>
+            <td colspan="2">Computer Architecture</td>
             <td></td> <td></td>
         </tr>
     </tbody>
