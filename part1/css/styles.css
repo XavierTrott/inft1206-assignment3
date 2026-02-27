@@ -1,0 +1,49 @@
+/* 
+Name: Xavier Trott
+File: styles.css
+Date: 26 February 2026
+Description: Styling for the buisness card
+*/
+
+/* overall page styling */
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+/* card container */
+.card {
+    width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #333;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* logo */
+.card img {
+    width: 60px;
+    height: 60px;
+}
+
+/* name */
+.card h1 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+/* occupation */
+.title {
+    font-size: 16px;
+    color: #555;
+}
+
+/* website */
+a {
+    color: #000000;
+    text-decoration: none;
+}
