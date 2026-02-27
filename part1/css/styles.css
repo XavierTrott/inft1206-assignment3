@@ -7,7 +7,7 @@ Description: Styling for the buisness card
 
 /* overall page styling */
 body {
-    background-color: #f4f4f4;
+    background: linear-gradient(to right, #d4ebff, #f0f0f0);
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 40px;
@@ -18,8 +18,8 @@ body {
     width: 350px;
     margin: 0 auto;
     padding: 20px;
-    background-color: white;
-    border: 1px solid #333;
+    background-color: #fafafa;
+    border: 1px solid #cccccc;
     border-radius: 10px;
     text-align: center;
 }
@@ -32,6 +32,7 @@ body {
 
 /* name */
 .card h1 {
+    color: #333333;
     font-size: 22px;
     margin: 10px 0;
 }
@@ -44,6 +45,6 @@ body {
 
 /* website */
 a {
-    color: #000000;
+    color: #0066cc;
     text-decoration: none;
 }
